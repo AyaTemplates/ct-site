@@ -1,0 +1,21 @@
+{
+  "banner": {
+    "enabled": false
+  },
+  "recentProducts": {
+    "enabled": true,
+    "count": 17
+  },
+  "brandStory": {
+    "enabled": false
+  },
+  "testimonials": {
+    "enabled": false
+  },
+  "newsletter": {
+    "enabled": true
+  },
+  "brands": {
+    "enabled": false
+  }
+}

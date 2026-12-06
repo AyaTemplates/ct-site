@@ -1,0 +1,35 @@
+{
+  "products": {
+    "jewelrify": "/product/jewelrifypro/",
+    "designstudio": "/product/designstudiopro/",
+    "motospeed": "/product/motospeedpro/",
+    "farmlight": "/product/farmpro/",
+    "multisport": "/product/multisportpro/",
+    "artgallery": "/product/artgallerypro/",
+    "datinglite": "/product/datingpro/",
+    "hospitallight": "/product/hospitalpro/",
+    "all-premium-wordpress-themes": "/products/"
+  },
+  "pages": {
+    "all-premium-wordpress-themes-bundle": "/",
+    "newsletter": "/",
+    "pricing": "/products/",
+    "contacts": "/contact/",
+    "my-account": "/products/",
+    "shop": "/products/"
+  },
+  "docs": [
+    "theme-installation",
+    "one-click-demo-import",
+    "clients-testimonials-projects",
+    "header-logo",
+    "homepage",
+    "contact-form-template",
+    "customize-theme-colors",
+    "animation-effect-customization",
+    "menus",
+    "theme-options-overview",
+    "translate-a-theme",
+    "update-to-latest-theme-version"
+  ]
+}

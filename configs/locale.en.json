@@ -1,0 +1,254 @@
+{
+  "phone": "",
+  "address": "",
+  "siteName": "Customizable Themes",
+  "siteTagline": "Free & Premium WordPress Themes",
+  "siteUrl": "https://customizablethemes.com",
+  "logoPath": "/logo.jpg",
+  "promoBanner": {
+    "lines": [
+      "HUMAN-MADE WORDPRESS THEMES"
+    ]
+  },
+  "labels": {
+    "phone": "Phone",
+    "address": "Address",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contacts",
+    "followUs": "Follow Us",
+    "searchPlaceholder": "Search themes...",
+    "allCategories": "All Categories",
+    "sortByName": "Sort by Name",
+    "sortByPrice": "Sort by Price",
+    "sortByNewest": "Sort by Newest",
+    "loadingProducts": "Loading themes...",
+    "noProductsFound": "No themes found...",
+    "productDetails": "Theme Details",
+    "products": "Shop",
+    "recentProducts": "Shop",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "livePreview": "Live Preview",
+    "viewProduct": "View Theme",
+    "cartEmpty": "Your cart is empty.",
+    "viewCart": "View Cart",
+    "total": "Total",
+    "quantity": "Quantity",
+    "proceedToCheckout": "Proceed to Checkout",
+    "remove": "Remove",
+    "unitPrice": "Unit Price",
+    "productTotal": "Product Total",
+    "cartTitle": "Your Shopping Cart",
+    "yourCart": "Cart",
+    "price": "Price",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "noShippingSelected": "Not selected",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "country": "Country",
+    "state": "State",
+    "city": "City",
+    "address1": "Address Line 1",
+    "address2": "Address Line 2",
+    "postalCode": "Postal Code",
+    "shippingInformation": "Shipping Information",
+    "billingInformation": "Billing Information",
+    "shippingMethod": "Shipping Method",
+    "paymentMethod": "Payment Method",
+    "placeOrder": "Place Order",
+    "placingOrder": "Placing Order...",
+    "checkoutValidationError": "Please complete all required fields.",
+    "orderPlacedSuccess": "Your order has been placed successfully!",
+    "orderFailed": "Failed to place order. Please try again.",
+    "sameAsShipping": "Same as Shipping",
+    "orderConfirmationTitle": "Your Customizable Themes Order Confirmation",
+    "orderConfirmationMessage": "Your order was placed successfully. Thank you for your purchase!",
+    "orderDetails": "Order Details",
+    "orderId": "Order ID",
+    "orderDate": "Order Date",
+    "completeBeforePayment": "Please complete all billing fields before selecting a payment method.",
+    "payNow": "Pay Now"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Article Section",
+      "href": "/article-section/"
+    },
+    {
+      "label": "Documentation",
+      "href": "/documentation/",
+      "children": [
+        {
+          "label": "Theme Installation",
+          "href": "/documentation/theme-installation/"
+        },
+        {
+          "label": "One Click Demo Import",
+          "href": "/documentation/one-click-demo-import/"
+        },
+        {
+          "label": "Clients, Testimonials, Projects",
+          "href": "/documentation/clients-testimonials-projects/"
+        },
+        {
+          "label": "Header Logo",
+          "href": "/documentation/header-logo/"
+        },
+        {
+          "label": "Homepage",
+          "href": "/documentation/homepage/"
+        },
+        {
+          "label": "Contact Form Template",
+          "href": "/documentation/contact-form-template/"
+        },
+        {
+          "label": "Customize Theme Colors",
+          "href": "/documentation/customize-theme-colors/"
+        },
+        {
+          "label": "Animation Effect Customization",
+          "href": "/documentation/animation-effect-customization/"
+        },
+        {
+          "label": "Menus",
+          "href": "/documentation/menus/"
+        },
+        {
+          "label": "Theme Options Overview",
+          "href": "/documentation/theme-options-overview/"
+        },
+        {
+          "label": "Translate a Theme",
+          "href": "/documentation/translate-a-theme/"
+        },
+        {
+          "label": "Update to Latest Theme Version",
+          "href": "/documentation/update-to-latest-theme-version/"
+        }
+      ]
+    },
+    {
+      "label": "Shop",
+      "href": "/products/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Contacts",
+      "href": "/contact/"
+    }
+  ],
+  "footerLinks": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Shop",
+      "href": "/products/"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog/"
+    },
+    {
+      "label": "Documentation",
+      "href": "/documentation/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Contacts",
+      "href": "/contact/"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Refund and Returns Policy",
+      "href": "/refund_returns/"
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "facebook",
+      "icon": "SiFacebook",
+      "url": "https://www.facebook.com/customizable.theme/"
+    },
+    {
+      "id": "instagram",
+      "icon": "SiInstagram",
+      "url": "https://www.instagram.com/customizable.themes/"
+    },
+    {
+      "id": "pinterest",
+      "icon": "SiPinterest",
+      "url": "https://www.pinterest.com/customizablethemes/"
+    }
+  ],
+  "homepage": {
+    "banner": {
+      "title": "Customizable Themes",
+      "subtitle": "Your Zen WordPress Themes",
+      "buttonText": "Browse Themes",
+      "imagePath": "/homepage-banner.jpg",
+      "ctaLink": "/products"
+    },
+    "brandStory": {
+      "title": "About Customizable Themes",
+      "description": "Beautifully designed WordPress templates, aiming simplicity, balance, and harmony.",
+      "buttonText": "Read More",
+      "ctaLink": "/about"
+    },
+    "testimonialsTitle": "What Our Customers Say",
+    "testimonials": [],
+    "newsletter": {
+      "title": "Newsletter Subscription",
+      "description": "Subscribe to receive news about new customizable WordPress themes, updates and special offers.",
+      "placeholder": "Enter your email",
+      "buttonText": "Subscribe"
+    },
+    "brandsTitle": "",
+    "brands": []
+  },
+  "about": {
+    "title": "About",
+    "content": "Welcome to our Customizable Themes shop!\n\nDiscover a curated collection of WordPress templates designed with simplicity, balance, and visual harmony in mind. Each theme is crafted to help you create a calm, minimalistic, and elegant online presence – whether you’re building a blog, portfolio, or online store.\n\nOur templates reflect the peaceful aesthetics of Minimalism. They are fully customizable, responsive on all devices, fast-loading, and easy to work with. Clear setup instructions and theme support are included to ensure a smooth experience.\n\nTake your time to explore our WordPress templates and find the one that best fits your project."
+  },
+  "contactForm": {
+    "title": "Contacts",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Your Message",
+    "buttonText": "Send Message",
+    "successMessage": "Your message has been sent successfully!",
+    "errorMessage": "Failed to send message. Please try again later.",
+    "captchaError": "reCAPTCHA is not yet available."
+  },
+  "copyright": "Copyright © 2017 - 2026 CustomizableThemes.com.",
+  "email": "info@CustomizableThemes.com",
+  "seo": {
+    "homeTitle": "Customizable Themes – WordPress Themes",
+    "homeDescription": "Customizable Themes – human-made, fully responsive and customizable premium WordPress themes with One Click Demo Import, WooCommerce support and free lifetime updates.",
+    "blogDescription": "News, tips and articles about customizable WordPress themes, web design and themes customization."
+  }
+}
