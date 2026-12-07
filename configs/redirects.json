@@ -7,11 +7,10 @@
     "multisport": "/product/multisportpro/",
     "artgallery": "/product/artgallerypro/",
     "datinglite": "/product/datingpro/",
-    "hospitallight": "/product/hospitalpro/",
-    "all-premium-wordpress-themes": "/products/"
+    "hospitallight": "/product/hospitalpro/"
   },
   "pages": {
-    "all-premium-wordpress-themes-bundle": "/",
+    "all-premium-wordpress-themes-bundle": "/product/all-premium-wordpress-themes/",
     "newsletter": "/",
     "pricing": "/products/",
     "contacts": "/contact/",

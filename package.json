@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build",
+    "build": "node scripts/build-posts.mjs && next build",
     "build:vercel": "next build",
     "build:cloudflare": "opennextjs-cloudflare build",
     "preview:cloudflare": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
@@ -22,6 +22,7 @@
     "framer-motion": "^12.23.26",
     "jsdom": "^27.4.0",
     "lucide-react": "^0.562.0",
+    "marked": "^15.0.12",
     "next": "^16.1.1",
     "nodemailer": "^7.0.12",
     "react": "^19.2.3",

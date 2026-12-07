@@ -1,6 +1,7 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState } from "react";
+import { createContext, useContext } from "react";
+import { getLocalization } from "../utils/getLocalization";
 
 // Define Localization Structure
 interface LocalizationData {
@@ -59,18 +60,9 @@ interface LocalizationData {
 const LocalizationContext = createContext<LocalizationData | null>(null);
 
 export function LocalizationProvider({ children }: { children: React.ReactNode }) {
-  const [localization, setLocalization] = useState<LocalizationData | null>(null);
-
-  useEffect(() => {
-    fetch("/api/localization/")
-      .then((res) => res.json())
-      .then((data) => setLocalization(data))
-      .catch(() => console.error("Failed to load localization"));
-  }, []);
-
-  if (!localization) {
-    return <p className="text-center text-gray-600">Loading...</p>; // Show loading state while fetching
-  }
+  // The texts come from configs/locale.en.json, bundled at build time: available on the server too,
+  // so pages are rendered as full HTML (no "Loading..." placeholder, better for SEO).
+  const localization = getLocalization() as unknown as LocalizationData;
 
   return <LocalizationContext.Provider value={localization}>{children}</LocalizationContext.Provider>;
 }

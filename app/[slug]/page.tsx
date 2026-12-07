@@ -12,6 +12,15 @@ import { getLocalization } from "../utils/getLocalization";
 
 type Params = Promise<{ slug: string }>;
 
+// Non-Latin addresses (e.g. Cyrillic) arrive URL-encoded: decode before looking the post/page up
+const decodeSlug = (s: string) => {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return s;
+  }
+};
+
 const localeData = getLocalization();
 
 // Only the migrated WordPress posts/pages exist at the root; everything else is a 404
@@ -25,7 +34,7 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
-  const { slug } = await params;
+  const slug = decodeSlug((await params).slug);
   const post = getBlogPostBySlug(slug);
   const page = post ? undefined : getContentPageBySlug(slug);
   const item = post || page;
@@ -48,7 +57,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 }
 
 export default async function ContentPage({ params }: { params: Params }) {
-  const { slug } = await params;
+  const slug = decodeSlug((await params).slug);
   const post = getBlogPostBySlug(slug);
   const page = post ? undefined : getContentPageBySlug(slug);
   const item = post || page;
