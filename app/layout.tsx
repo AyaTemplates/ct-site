@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(localeData.siteUrl || "http://localhost:3000"),
   title: localeData.siteName,
   description: localeData.siteTagline,
+  other: {
+    "google-adsense-account": "ca-pub-1691864918222360",
+  },
 };
 
 export default function RootLayout({
