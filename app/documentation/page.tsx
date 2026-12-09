@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getDocumentationPages } from "../utils/getDocumentation";
 import { getLocalization } from "../utils/getLocalization";
+import { isDocumentationNoindex, NOINDEX } from "../utils/seoNoindex";
 
 const localeData = getLocalization();
 
@@ -9,6 +10,7 @@ const localeData = getLocalization();
 export const metadata: Metadata = {
   title: `Documentation - ${localeData.siteName}`,
   description: `${localeData.siteName} documentation: theme installation, demo import, customization and translation guides`,
+  ...(isDocumentationNoindex() ? { robots: NOINDEX } : {}),
 };
 
 export default function DocumentationPage() {

@@ -9,6 +9,7 @@ import {
   formatDate,
 } from "../utils/getContent";
 import { getLocalization } from "../utils/getLocalization";
+import { isNoindexSlug, NOINDEX } from "../utils/seoNoindex";
 
 type Params = Promise<{ slug: string }>;
 
@@ -45,6 +46,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     title: `${item.title} – ${localeData.siteName}`,
     description,
     alternates: { canonical: `/${item.slug}/` },
+    ...(isNoindexSlug(item.slug) ? { robots: NOINDEX } : {}),
     openGraph: {
       title: item.title,
       description,

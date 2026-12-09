@@ -7,6 +7,7 @@ import {
   getDocumentationSlugs,
 } from "../../utils/getDocumentation";
 import { getLocalization } from "../../utils/getLocalization";
+import { isDocumentationNoindex, NOINDEX } from "../../utils/seoNoindex";
 
 const localeData = getLocalization();
 
@@ -35,6 +36,7 @@ export async function generateMetadata(props: {
     title: `${page.title} - Documentation - ${localeData.siteName}`,
     description: page.description,
     alternates: { canonical: `/documentation/${page.slug}/` },
+    ...(isDocumentationNoindex() ? { robots: NOINDEX } : {}),
   };
 }
 
