@@ -6,7 +6,7 @@ export async function POST(req: Request) {
     if (!email) return NextResponse.json({ error: "Email is required" }, { status: 400 });
     if (!consent) return NextResponse.json({ error: "GDPR consent is required" }, { status: 400 });
 
-    const 【entity-MAILCHIMP_API_KEY¦canonical_name=Mailchimp】 = process.env.【entity-MAILCHIMP_API_KEY¦canonical_name=Mailchimp】;
+    const MAILCHIMP_API_KEY = process.env.MAILCHIMP_API_KEY;
     const MAILCHIMP_AUDIENCE_ID = process.env.MAILCHIMP_AUDIENCE_ID;
     const MAILCHIMP_SERVER_PREFIX = process.env.MAILCHIMP_SERVER_PREFIX;
 
