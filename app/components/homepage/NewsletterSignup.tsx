@@ -55,7 +55,7 @@ export default function NewsletterSignup() {
                 className="mr-2 align-middle"
               />
               <span className="align-middle">
-                Съгласен съм с{" "}
+                I agree with{" "}
                 <a href="/privacy-policy/" target="_blank" className="underline">
                   Privacy Policy
                 </a>{" "}
